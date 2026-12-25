@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Nufi Server</title>
+<meta name="description" content="Privacy policy for the Nufi Server Android app.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #1a1a1a;
+    --bg: #ffffff;
+    --muted: #5a5a5a;
+    --accent: #b5490e;
+    --border: #e3e3e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e8e8e8;
+      --bg: #14161a;
+      --muted: #a3a3a3;
+      --accent: #ff8a4c;
+      --border: #2a2d33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 5rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin-bottom: 0.25rem;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+  .lede {
+    font-size: 1.05rem;
+    padding: 1rem 1.1rem;
+    border-left: 3px solid var(--accent);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 2rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 2.4rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border);
+  }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: 0.35rem; }
+  code {
+    background: color-mix(in srgb, var(--fg) 8%, transparent);
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy — Nufi Server</h1>
+  <p class="updated">Last updated: 2026-12-25</p>
+
+  <h2>The short version</h2>
+  <p class="lede">Nufi Server turns your phone into a server on your own network. It has no cloud service, no account with us, no analytics and no ads. We do not collect, receive or share any of your data. What the app holds stays on your phone and is served only to devices that sign in to it.</p>
+
+  <h2>What Nufi Server stores on your device</h2>
+  <ul>
+    <li>the web login (username and a salted hash of the password, never the password itself) you create during setup</li>
+    <li>app settings, such as the port, which modules are on, and the folder you granted to each module</li>
+    <li>a search index and a music index built from the folders you granted (file names, titles, artists, albums, cover art)</li>
+    <li>a short log of server events (such as the server starting or stopping) shown on the dashboard</li>
+  </ul>
+  <p>This is kept in the app's private storage. It is not uploaded anywhere.</p>
+
+  <h2>Your files</h2>
+  <p>Nufi Server only reaches the folders you choose through the Android folder picker. It cannot read anything else. Files are sent only to a browser or device that has signed in to your server, and only for modules you have enabled. Deleting a module removes its settings and folder grant, never your files.</p>
+
+  <h2>Network use</h2>
+  <p>The app runs a web server on your phone, reachable on your local network (and wherever you choose to expose that network, for example through a VPN you set up yourself). It makes no connections to our servers or to any third party. Sign-in sessions are kept in memory, repeated failed logins are rate limited, and the server runs only while you start it.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Internet / network</strong>: to run the local web server.</li>
+    <li><strong>Foreground service</strong>: to keep the server running with a visible notification while it is on.</li>
+    <li><strong>Notifications</strong>: to show that notification.</li>
+    <li><strong>Wake lock</strong>: to keep the phone serving while the screen is off.</li>
+    <li><strong>Folder access</strong>: granted by you, per folder, through the system picker.</li>
+  </ul>
+
+  <h2>Device status</h2>
+  <p>The dashboard and status page show the phone's battery level and similar device status, and your local network address. This is read on the device and shown only to you and to signed-in users.</p>
+
+  <h2>What Nufi Server does not do</h2>
+  <ul>
+    <li>No analytics, crash reporting or advertising identifiers.</li>
+    <li>No ads or advertising SDKs.</li>
+    <li>No location tracking, and no access to contacts, messages or call history.</li>
+    <li>No selling or sharing of information, because we never receive any.</li>
+  </ul>
+
+  <h2>Your responsibility</h2>
+  <p>Anyone who has your login and can reach your server can see the files in the modules you enabled. Use a strong password, and stop the server when you do not need it.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Clear the app's storage or uninstall it to remove all settings, the login and the indexes. Your own files are never touched. There is no server-side copy for us to delete.</p>
+
+  <h2>Children</h2>
+  <p>Nufi Server is not directed at children under 13.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If a future version sends any data off your device, this policy will be updated first and the app will ask for your consent.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <code>abhiramvanand@gmail.com</code></p>
+
+  <footer>
+    Source: <a href="https://github.com/AbhiramVAnand/privacy-policy/blob/main/nufi-server/privacy-policy.md">privacy-policy.md</a>
+  </footer>
+</main>
+</body>
+</html>
